@@ -57,6 +57,14 @@ export default function HomeScreen() {
                 onPress={() => alert('Delete pressed')}
               />
             </Link.Menu>
+            <Link.Menu title="More" icon="ellipsis">
+              <Link.MenuAction
+                title="Delete"
+                icon="trash"
+                destructive
+                onPress={() => alert('Delete pressed')}
+              />
+            </Link.Menu>
           </Link.Menu>
         </Link>
 
@@ -80,7 +88,7 @@ export default function HomeScreen() {
 
 const styles = StyleSheet.create({
   titleContainer: {
-    flexDirection: 'row',
+    flexDirection: 'column',
     alignItems: 'center',
     gap: 8,
   },
